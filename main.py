@@ -1,6 +1,6 @@
 """Simple Calculator - Day 1 mini project.
 
-Part 1: Add and subtract two numbers.
+Part 2: Multiply and divide two numbers.
 """
 
 
@@ -10,3 +10,11 @@ def add(a: float, b: float) -> float:
 
 def subtract(a: float, b: float) -> float:
     return a - b
+
+
+def multiply(a: float, b: float) -> float:
+    return a * b
+
+
+def divide(a: float, b: float) -> float:
+    return a / b
